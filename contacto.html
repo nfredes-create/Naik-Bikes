@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto - Naik Bikes</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<!-- Cabecera para incluir el logo enlazado al inicio de la página-->
+  <header>
+    <a href="index.html">
+    <img src="img/logo.png" alt="Logo Naik Bikes con enlace para volver al inicio" width="600">
+    </a>
+  </header>
+<!-- Para poder acceder desde todas las secciones a los diferentes apartados, se mantiene la etiqueta nav-->
+  <nav>
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="productos.html">Productos</a></li>
+      <li><a href="noticias.html">Noticias</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <h2>Contacto</h2>
+
+    <section class="contacto">
+      <p>Si deseas más información o tienes algún problema, completa el siguiente formulario o contáctanos en nuestras redes sociales.</p>
+<!-- Cremos nuestro formulario-->
+      <form action="#" method="post" class="formulario">
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="mensaje">Mensaje o consulta:</label>
+        <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+
+        <button type="submit">Enviar</button> <!-- Botón para enviar-->
+      </form>
+<!-- Div para poner diferentes redes sociales y logos-->
+      <div class="redes">
+        <h3>Síguenos</h3>
+        <div class="iconos">
+          <a href="#"><img src="img/facebook.png" alt="Facebook"></a>
+          <a href="#"><img src="img/x.png" alt="Twitter"></a>
+          <a href="#"><img src="img/ig.jpg" alt="Instagram"></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+<a href="https://creativecommons.org">Naik Bikes</a> © 2025 by <a href="https://creativecommons.org">Nicolás Fredes</a> is licensed under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a><img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/nc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/sa.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;">
+  </footer>
+
+</body>
+</html>
